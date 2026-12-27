@@ -1,0 +1,22 @@
+# Competition files, fitted models and predictions
+data/
+result*/
+scratch/
+*.parquet
+train.csv
+test.csv
+sample_submission.csv
+submission*.csv
+oof*.csv
+*.npz
+*.pt
+*.npy
+catboost_info/
+
+# Local tools and secrets
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+kaggle.json
